@@ -73,6 +73,9 @@ Objetivo: profundidad analítica y soporte a decisiones.
 * Durante el 2025 se observa que el segmento de cliente Estándar tiene mayor ingreso ($1.20 mill) pero con el margen más bajo (35.02%), aun cuando el margen en el segmento Económico es el más alto 35.23% pero bajo en comparación al año anterior; la categoría de Deporte se mantiene como una de mayor ingreso, sin embargo, otro que tiene el mismo ingreso es Hogar (0.69 mill), la evolución durante el 2025 los meses enero y diciembre siguen siendo los meses de mayor venta.
 
   En resumen, durante el 2024 se observa un mejor desempeño en ingresos vs 2025.
+
+<img width="1426" height="804" alt="image" src="https://github.com/user-attachments/assets/04025d3a-8262-40c3-9008-900259dd784a" />
+
 <br>
 
 ### **🔎 Vista Detalle**
@@ -88,8 +91,9 @@ Objetivo: profundidad analítica y soporte a decisiones.
 
 **A (Respuesta):**
 * El bajo desempeño en los ingresos durante 2025 se ve impactado por una baja en la cantidad de pedidos que hubo durante 2025 y que, al caer la cantidad de pedidos, también se ven impactadas las categorías adquiridas, y que el usuario realizó un cambio en sus hábitos de consumo de adquirir electrónica a enfocarse en el hogar.
-<br>
-&nbsp;
+
+<img width="1429" height="805" alt="image" src="https://github.com/user-attachments/assets/d42c0ea3-e6cc-4b32-a507-73bffe51dbc9" />
+
 <br>
 
 ## **Mensaje asincrónico para Slack (Modelo SCQA)**
