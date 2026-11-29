@@ -109,3 +109,7 @@ Objetivo: profundidad analítica y soporte a decisiones.
 >*👉 La tabla "Oportunidad de Mejora" (página Detalle) ya señala las combinaciones región/segmento/categoría a priorizar.*
 >
 >*Les comparto el link del dashboard, ¿Lo revisamos juntos esta semana?*
+
+### **Dashboard**
+
+https://app.powerbi.com/groups/me/reports/2a330719-258c-44b3-9916-86d8766a6f2d?ctid=98d87545-6dbc-40a5-b4a2-26018db80ad1&pbi_source=linkShare
