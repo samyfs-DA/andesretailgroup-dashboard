@@ -26,7 +26,7 @@ Brindar a la dirección ejecutiva un dashboard interactivo que permita entender 
 | 3. Aplicar principios de diseño visual |	Definir layout, jerarquía visual, colores y estructura antes de crear visualizaciones. |	Dashboard claro y profesional. |
 | 4. Crear visualizaciones efectivas | Diseñar dos vistas: Vista General (overview) y Vista Detalle (análisis específico). |	Visión ejecutiva + análisis profundo. |
 | 5. Filtros e interacciones |	Implementar filtros y configurar interacciones entre gráficos. |	Exploración dinámica del negocio. |
-| 6. Narrativa con modelo SQCA |	Construir historia dentro del dashboard y comunicar hallazgos vía Slack. |	Insight estratégico claro y accionable. |
+| 6. Narrativa con modelo SCQA |	Construir historia dentro del dashboard y comunicar hallazgos vía Slack. |	Insight estratégico claro y accionable. |
 <br>
 
 ## **📊 Estructura esperada del Dashboard**
@@ -94,14 +94,14 @@ Objetivo: profundidad analítica y soporte a decisiones.
 
 ## **Mensaje asincrónico para Slack (Modelo SCQA)**
 
-**📊 Actualización desempeño comercial**
-
-*Dashboard de Desempeño Comercial — Andes Retail (2024-2025)*
-
-*2025 cerró por debajo de 2024: ingresos -6.6%, unidades -4.2%, utilidad -7.3%. Margen estable (~35%). La caída se concentra en el primer semestre.*
-
-*Hogar pasó de último lugar en 2024 a liderar en 2025, pero su margen está en la parte baja del rango normal en la mayoría de las regiones — antes de invertir más ahí, conviene mejorar su rentabilidad. Electrónica tuvo la mayor caída entre categorías, pendiente de diagnosticar si es por volumen o margen.*
-
-*👉 La tabla "Oportunidad de Mejora" (página Detalle) ya señala las combinaciones región/segmento/categoría a priorizar.*
-
-*Les comparto el link del dashboard, ¿Lo revisamos juntos esta semana?*
+>**📊 Actualización desempeño comercial**
+>
+>*Dashboard de Desempeño Comercial — Andes Retail (2024-2025)*
+>
+>*2025 cerró por debajo de 2024: ingresos -6.6%, unidades -4.2%, utilidad -7.3%. Margen estable (~35%). La caída se concentra en el primer semestre.*
+>
+>*Hogar pasó de último lugar en 2024 a liderar en 2025, pero su margen está en la parte baja del rango normal en la mayoría de las regiones — antes de invertir más ahí, conviene mejorar su rentabilidad. Electrónica tuvo la mayor caída entre categorías, pendiente de diagnosticar si es por volumen o margen.*
+>
+>*👉 La tabla "Oportunidad de Mejora" (página Detalle) ya señala las combinaciones región/segmento/categoría a priorizar.*
+>
+>*Les comparto el link del dashboard, ¿Lo revisamos juntos esta semana?*
