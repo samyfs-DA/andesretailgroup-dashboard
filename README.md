@@ -1,4 +1,3 @@
-<img width="1274" height="697" alt="AndesRG_overview" src="https://github.com/user-attachments/assets/01d0d8dd-7741-45d7-a39b-7e91d52050e3" />
 # **Dashboard de desempeño comercial**
 
 Andes Retail Group empresa de retail con operaciones en Perú, Chile y Colombia.
@@ -77,7 +76,8 @@ Objetivo: profundidad analítica y soporte a decisiones.
 
 <img width="1426" height="804" alt="image" src="https://github.com/user-attachments/assets/04025d3a-8262-40c3-9008-900259dd784a" />
 
-![Dashboard Andes Retail - Overview](https://github.com/samyfs-DA/andesretailgroup-dashboard/blob/main/AndesRG_overview.gif?raw=true)
+<img width="1274" height="697" alt="AndesRG_overview" src="https://github.com/user-attachments/assets/01d0d8dd-7741-45d7-a39b-7e91d52050e3" />
+
 
 <br>
 
@@ -96,6 +96,9 @@ Objetivo: profundidad analítica y soporte a decisiones.
 * El bajo desempeño en los ingresos durante 2025 se ve impactado por una baja en la cantidad de pedidos que hubo durante 2025 y que, al caer la cantidad de pedidos, también se ven impactadas las categorías adquiridas, y que el usuario realizó un cambio en sus hábitos de consumo de adquirir electrónica a enfocarse en el hogar.
 
 <img width="1429" height="805" alt="image" src="https://github.com/user-attachments/assets/d42c0ea3-e6cc-4b32-a507-73bffe51dbc9" />
+
+<img width="1284" height="702" alt="AndesRG_details" src="https://github.com/user-attachments/assets/714452f9-7c1a-4946-9589-e49aac4ec57a" />
+
 
 <br>
 
