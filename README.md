@@ -1,3 +1,4 @@
+<img width="1274" height="697" alt="AndesRG_overview" src="https://github.com/user-attachments/assets/01d0d8dd-7741-45d7-a39b-7e91d52050e3" />
 # **Dashboard de desempeño comercial**
 
 Andes Retail Group empresa de retail con operaciones en Perú, Chile y Colombia.
@@ -75,6 +76,8 @@ Objetivo: profundidad analítica y soporte a decisiones.
   En resumen, durante el 2024 se observa un mejor desempeño en ingresos vs 2025.
 
 <img width="1426" height="804" alt="image" src="https://github.com/user-attachments/assets/04025d3a-8262-40c3-9008-900259dd784a" />
+
+![Dashboard Andes Retail - Overview](https://github.com/samyfs-DA/andesretailgroup-dashboard/blob/main/AndesRG_overview.gif?raw=true)
 
 <br>
 
